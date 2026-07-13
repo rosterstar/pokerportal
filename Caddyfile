@@ -1,0 +1,23 @@
+{$DOMAIN} {
+	# LiveKit signaling (WebSocket) и RTC-over-TCP fallback
+	handle_path /livekit/* {
+		reverse_proxy livekit:7880
+	}
+
+	# Socket.IO — игровые события в реальном времени
+	handle /socket.io/* {
+		reverse_proxy backend:8000
+	}
+
+	# REST API
+	handle /api/* {
+		reverse_proxy backend:8000
+	}
+
+	# Всё остальное — React SPA
+	handle {
+		reverse_proxy frontend:80
+	}
+
+	encode gzip zstd
+}

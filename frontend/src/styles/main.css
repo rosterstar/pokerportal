@@ -1,0 +1,255 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0f1117;
+  color: #eee;
+}
+
+.login, .join {
+  max-width: 320px;
+  margin: 80px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #1b1e27;
+  color: #eee;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  background: #2d6a4f;
+  border: none;
+}
+
+button:hover { background: #3a8564; }
+
+.app {
+  max-width: 900px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.poker-table {
+  background: #14532d;
+  border-radius: 20px;
+  padding: 20px;
+  position: relative;
+}
+
+.board {
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+
+.seats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.seat {
+  background: #1b1e27;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+}
+
+.seat.empty { opacity: 0.4; }
+.seat.acting { outline: 2px solid gold; }
+.seat.winner { outline: 2px solid #4ade80; background: #16342a; }
+.folded { color: #888; font-size: 12px; }
+.street-bet { color: #fbbf24; font-size: 12px; margin-top: 2px; }
+.winner-tag { color: #4ade80; font-size: 12px; font-weight: bold; }
+.sitting-out { color: #f59e0b; font-size: 11px; }
+.action-panel button.all-in {
+  background: #b91c1c;
+}
+.action-panel button.all-in:hover {
+  background: #dc2626;
+}
+.hand-finished-banner {
+  text-align: center;
+  margin-top: 12px;
+  padding: 8px;
+  background: #1b1e27;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* === Auth === */
+.auth-screen {
+  max-width: 320px;
+  margin: 80px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 4px;
+  background: #1b1e27;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.auth-tabs button {
+  flex: 1;
+  background: transparent;
+  border-radius: 6px;
+}
+
+.auth-tabs button.active {
+  background: #2d6a4f;
+}
+
+/* === Lobby === */
+.lobby {
+  max-width: 480px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.lobby-tables {
+  background: #1b1e27;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.lobby-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.lobby-header h3 {
+  margin: 0;
+}
+
+.lobby-header button {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.table-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  background: #14171f;
+  margin-bottom: 8px;
+}
+
+.table-name {
+  font-weight: bold;
+}
+
+.table-meta {
+  font-size: 12px;
+  color: #999;
+}
+
+.empty-hint {
+  color: #888;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.lobby-create {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.create-form {
+  background: #1b1e27;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.create-form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.create-form-row label {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.lobby-manual {
+  color: #999;
+  font-size: 13px;
+}
+
+.lobby-manual summary {
+  cursor: pointer;
+}
+
+.manual-join {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.manual-join input {
+  flex: 1;
+}
+
+.hint {
+  text-align: center;
+  color: #888;
+  margin-top: 12px;
+}
+
+.action-panel {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  justify-content: center;
+}
+
+.chat {
+  background: #1b1e27;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.chat-log { max-height: 150px; overflow-y: auto; font-size: 13px; }
+.error { color: #ff6b6b; }
+.video-error {
+  background: #2a1616;
+  border: 1px solid #ff6b6b;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}

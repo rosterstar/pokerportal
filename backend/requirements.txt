@@ -1,0 +1,20 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-socketio==5.11.4
+sqlalchemy[asyncio]==2.0.35
+asyncpg==0.29.0
+alembic==1.13.2
+redis==5.0.8
+pydantic==2.9.2
+pydantic-settings==2.5.2
+pokerkit==0.7.4
+livekit-api==0.7.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+# ВАЖНО: жёстко фиксируем bcrypt на 4.0.1. passlib 1.7.4 (последний релиз,
+# библиотека давно не обновляется) несовместим с bcrypt>=4.1 — при попытке
+# захэшировать пароль падает с ValueError из недр passlib. Проверено на
+# реальном прогоне: с bcrypt==5.0.0 регистрация падает с Internal Server
+# Error, с bcrypt==4.0.1 всё работает.
+bcrypt==4.0.1
+python-multipart==0.0.9

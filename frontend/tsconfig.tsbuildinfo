@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/AuthScreen.tsx","./src/components/PokerTable.tsx","./src/components/TableLobby.tsx","./src/components/VideoRoom.tsx","./src/hooks/useSocket.ts"],"version":"5.9.3"}

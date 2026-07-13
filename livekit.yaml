@@ -1,0 +1,22 @@
+port: 7880
+
+rtc:
+  tcp_port: 7881
+  port_range_start: 50000
+  port_range_end: 50100
+  use_external_ip: true
+
+# ВАЖНО: замени на свои реальные значения из .env (LIVEKIT_API_KEY / LIVEKIT_API_SECRET).
+# LiveKit не подставляет переменные окружения в этот yaml-файл автоматически,
+# так что либо пропиши их сюда вручную, либо сгенерируй файл из шаблона перед запуском:
+#   envsubst < livekit.yaml.template > livekit.yaml
+keys:
+  devkey_change_me: devsecret_change_me_to_something_long_and_random
+
+room:
+  auto_create: true
+  empty_timeout: 300   # закрыть комнату через 5 мин без участников
+  departure_timeout: 20
+
+logging:
+  level: info
